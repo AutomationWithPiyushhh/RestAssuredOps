@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-25T19:08:47 IST" name="Suite" finished-at="2025-11-25T19:08:57 IST" duration-ms="9925">
+    <groups>
+    </groups>
+    <test started-at="2025-11-25T19:08:47 IST" name="Test" finished-at="2025-11-25T19:08:57 IST" duration-ms="9925">
+      <class name="api.test.UserTest2">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:api.test.UserTest2@292b08d6]" started-at="2025-11-25T19:08:48 IST" name="setUp" finished-at="2025-11-25T19:08:48 IST" duration-ms="418" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testPostUser()[pri:0, instance:api.test.UserTest2@292b08d6]" started-at="2025-11-25T19:08:48 IST" name="testPostUser" finished-at="2025-11-25T19:08:51 IST" duration-ms="3055" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPostUser -->
+        <test-method signature="testGetUserByName()[pri:0, instance:api.test.UserTest2@292b08d6]" started-at="2025-11-25T19:08:51 IST" name="testGetUserByName" finished-at="2025-11-25T19:08:53 IST" depends-on-methods="api.test.UserTest2.testPostUser" duration-ms="1620" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserByName -->
+        <test-method signature="testUpdateUserByName()[pri:0, instance:api.test.UserTest2@292b08d6]" started-at="2025-11-25T19:08:53 IST" name="testUpdateUserByName" finished-at="2025-11-25T19:08:56 IST" depends-on-methods="api.test.UserTest2.testGetUserByName" duration-ms="3059" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdateUserByName -->
+        <test-method signature="testDeleteUserByName()[pri:0, instance:api.test.UserTest2@292b08d6]" started-at="2025-11-25T19:08:56 IST" name="testDeleteUserByName" finished-at="2025-11-25T19:08:57 IST" depends-on-methods="api.test.UserTest2.testUpdateUserByName" duration-ms="1560" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteUserByName -->
+      </class> <!-- api.test.UserTest2 -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+
+    <!-- ===== Properties ===== -->
+    <Properties>
+        <!-- Base folder for all log files -->
+        <Property name="basePath">./logs</Property>
+    </Properties>
+
+    <!-- ===== Appenders (Where logs will be written) ===== -->
+    <Appenders>
+
+        <!-- Console Output -->
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n"/>
+        </Console>
+
+        <!-- Rolling File Output -->
+        <RollingFile name="File"
+                     fileName="${basePath}/automation.log"
+                     filePattern="${basePath}/automation-%d{yyyy-MM-dd-HH-mm-ss}.log">
+
+            <PatternLayout pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n"/>
+
+            <Policies>
+                <SizeBasedTriggeringPolicy size="50MB"/>
+            </Policies>
+
+        </RollingFile>
+
+    </Appenders>
+
+    <!-- ===== Log Levels ===== -->
+    <Loggers>
+
+        <!-- Root Logger: Controls the default logging level -->
+        <Root level="Debug">
+            <!-- Write to Rolling File -->
+            <AppenderRef ref="File"/>
+            <!-- Uncomment to enable console logging -->
+            <!-- <AppenderRef ref="Console"/> -->
+        </Root>
+
+    </Loggers>
+
+</Configuration>
